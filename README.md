@@ -52,6 +52,7 @@
 | [0039-combination-sum](https://github.com/siddarth-kadat/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/siddarth-kadat/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/siddarth-kadat/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/siddarth-kadat/LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/siddarth-kadat/LeetCode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/siddarth-kadat/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/siddarth-kadat/LeetCode/tree/master/0078-subsets) |
@@ -247,6 +248,7 @@
 | [0039-combination-sum](https://github.com/siddarth-kadat/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/siddarth-kadat/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/siddarth-kadat/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/siddarth-kadat/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/siddarth-kadat/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/siddarth-kadat/LeetCode/tree/master/0090-subsets-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/siddarth-kadat/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -281,4 +283,8 @@
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/siddarth-kadat/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/siddarth-kadat/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
